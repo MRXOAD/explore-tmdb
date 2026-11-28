@@ -50,6 +50,7 @@
   "homepage": "https://explore-tmdb.inpercima.net/",
   "license": "MIT",
   "name": "explore-tmdb",
+  "packageManager": "pnpm@12.21.0",
   "private": true,
   "repository": "https://github.com/inpercima/explore-tmdb/",
   "scripts": {
